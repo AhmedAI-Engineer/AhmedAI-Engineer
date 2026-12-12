@@ -5,6 +5,7 @@ BBIT — Major in Artificial Intelligence, University of Engineering and Technol
 
 AI/ML Engineer with two AI/ML internships, specializing in computer vision, deep learning, and agentic AI systems. Experienced across the full ML lifecycle — data preprocessing, model training, evaluation, and deployment with Streamlit, FastAPI, Docker, and Vercel.
 
+- 🌐 **Portfolio Website:** [ahmedai-engineer.github.io](https://ahmedai-engineer.github.io/)
 - 🔗 **LinkedIn:** [linkedin.com/in/ahmedawan08](https://www.linkedin.com/in/ahmedawan08)
 - 💼 **Upwork:** [Hire me on Upwork](https://www.upwork.com/freelancers/~011cfc785a9c8c0b62)
 
